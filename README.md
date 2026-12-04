@@ -23,7 +23,7 @@ Base: /scratch/raghavendra.v/deg_fdr_project/
 
 ## Environment
 
-module load R/4.4.1
+conda env create -f environment.yml && conda activate degfdr
 
 Package versions: /scratch/raghavendra.v/deg_fdr_project/sessionInfo.txt
 
