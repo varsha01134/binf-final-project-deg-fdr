@@ -2,3 +2,5 @@ data/
 *.rds
 *.gz
 *.zip
+data_shared
+results/fig1/permutations/
